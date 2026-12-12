@@ -180,6 +180,51 @@
       "source": "https://www.nonsan.go.kr/sunshine/html/sub03/0301.html",
       "lat": 36.10195,
       "lng": 127.106
+    },
+    {
+      "region": "제주",
+      "name": "성산일출봉",
+      "desc": "제주 동쪽 바다를 내려다보는 해안 분화구",
+      "kind": "오름",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349&menuId=DOM_000001720001000000",
+      "lat": 33.462147,
+      "lng": 126.936424
+    },
+    {
+      "region": "제주",
+      "name": "협재해수욕장",
+      "desc": "흰 모래사장 너머로 비양도가 보이는 해변",
+      "kind": "해변",
+      "source": "https://m.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697&menuId=DOM_000001718006000000",
+      "lat": 33.3924809,
+      "lng": 126.2389861
+    },
+    {
+      "region": "제주",
+      "name": "천지연폭포",
+      "desc": "울창한 숲길 끝에서 깊은 연못으로 떨어지는 폭포",
+      "kind": "폭포",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500618&menuId=DOM_000001719005000000",
+      "lat": 33.2447173,
+      "lng": 126.5598201
+    },
+    {
+      "region": "제주",
+      "name": "비자림",
+      "desc": "오래된 비자나무 사이로 산책로가 이어지는 숲",
+      "kind": "숲",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500270&menuId=DOM_000001718001000000",
+      "lat": 33.491318,
+      "lng": 126.811386
+    },
+    {
+      "region": "제주",
+      "name": "오설록 티뮤지엄",
+      "desc": "제주 녹차밭을 바라보며 차 문화를 만나는 전시 공간",
+      "kind": "박물관",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=cont_000000000500457&menuid=dom_000001718001000000",
+      "lat": 33.30601,
+      "lng": 126.2901309
     }
   ]
 }
