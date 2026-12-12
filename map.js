@@ -1,6 +1,11 @@
 "use strict";
 
-const boundaryKeys = new Map([["서울", "seoul"], ["부산", "busan"], ["강릉", "gangneung"]]);
+const boundaryKeys = new Map([
+  ["서울", "seoul"],
+  ["부산", "busan"],
+  ["강릉", "gangneung"],
+  ["충청남도 논산시", "nonsan"],
+]);
 
 const pinOffsets = [
   [0, 0],
