@@ -1,0 +1,291 @@
+:root {
+  color-scheme: light;
+  --page: #f8f6fc;
+  --surface: #fff;
+  --ink: #231934;
+  --muted: #60546f;
+  --accent: #6534b7;
+  --accent-dark: #51229e;
+  --accent-soft: #f0e9fc;
+  --line: #e6dff0;
+  font-family: Pretendard, "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  min-width: 0;
+  background: var(--page);
+  color: var(--ink);
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.shell {
+  width: min(100% - 3rem, 70rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 4rem;
+  color: var(--accent-dark);
+  font-size: 1.14rem;
+  font-weight: 800;
+  letter-spacing: -.055em;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: .65rem;
+  background: var(--accent);
+}
+
+.pin {
+  display: grid;
+  width: .89rem;
+  height: .89rem;
+  place-items: center;
+  border: .11rem solid white;
+  border-radius: 50% 50% 50% .15rem;
+  transform: translateY(-.08rem) rotate(-45deg);
+}
+
+.pin::after {
+  content: "";
+  width: .22rem;
+  height: .22rem;
+  border-radius: 50%;
+  background: white;
+}
+
+main.shell { padding-block: 2.25rem 4rem; }
+
+.hero {
+  display: grid;
+  align-items: center;
+  min-height: 19.75rem;
+  padding: 2.6rem clamp(1.35rem, 5vw, 3.7rem);
+  border-radius: 1.55rem;
+  background:
+    linear-gradient(90deg, rgb(35 15 65 / .94) 0%, rgb(40 19 70 / .81) 35%, rgb(49 26 78 / .19) 83%),
+    #4e3379 url("assets/weekend-coast.png") center 54% / cover no-repeat;
+  box-shadow: 0 .9rem 2.4rem rgb(62 34 99 / .13);
+  color: white;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -.085em;
+  line-height: 1.17;
+}
+
+.hero h1 span {
+  display: block;
+  margin-bottom: .16em;
+  color: #dfcaff;
+}
+
+.region-picker {
+  min-inline-size: 0;
+  margin: 2rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.region-picker legend {
+  margin-bottom: .65rem;
+  padding: 0;
+  color: var(--muted);
+  font-size: .87rem;
+  font-weight: 700;
+}
+
+.region-options {
+  display: flex;
+  gap: .55rem;
+  flex-wrap: wrap;
+}
+
+.region-option { cursor: pointer; }
+
+.region-option span {
+  display: grid;
+  min-width: 5.2rem;
+  min-height: 2.75rem;
+  place-items: center;
+  padding-inline: .85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.region-option:hover span {
+  border-color: #c6abed;
+  color: var(--accent-dark);
+}
+
+.region-option input:checked + span {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 .2rem .55rem rgb(101 52 183 / .18);
+}
+
+.region-option input:focus-visible + span,
+.source-link:focus-visible {
+  outline: .16rem solid var(--accent-dark);
+  outline-offset: .22rem;
+}
+
+.results { margin-top: 1.8rem; }
+
+.results-header {
+  display: flex;
+  align-items: baseline;
+  gap: .75rem;
+  margin-bottom: .85rem;
+}
+
+.results-header h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  font-weight: 800;
+  letter-spacing: -.07em;
+}
+
+.place-count {
+  margin: 0;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.place-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(17.5rem, 100%), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.place-card {
+  display: flex;
+  min-width: 0;
+  min-height: 12rem;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 1.05rem;
+  background: var(--surface);
+  box-shadow: 0 .18rem .65rem rgb(41 19 79 / .035);
+  overflow-wrap: anywhere;
+}
+
+.place-card:focus-within,
+.place-card:hover { border-color: #cdb7ed; }
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+}
+
+.card-symbol {
+  display: grid;
+  width: 2.4rem;
+  height: 2.4rem;
+  place-items: center;
+  border-radius: .68rem;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-family: "Segoe UI Symbol", sans-serif;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.place-kind {
+  color: var(--accent-dark);
+  font-size: .83rem;
+  font-weight: 700;
+}
+
+.place-name {
+  margin: .7rem 0 .2rem;
+  font-size: 1.14rem;
+  font-weight: 800;
+  letter-spacing: -.055em;
+}
+
+.place-description {
+  margin: 0 0 .65rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  min-height: 1.75rem;
+  margin-top: auto;
+  color: var(--accent-dark);
+  font-size: .84rem;
+  font-weight: 700;
+  text-underline-offset: .2em;
+}
+
+.source-link:hover { color: var(--ink); }
+
+.empty-state {
+  margin: 1rem 0 0;
+  padding: 2.6rem 1rem;
+  border: 1px dashed #cdb7ed;
+  border-radius: 1rem;
+  background: #fbf8ff;
+  color: var(--muted);
+  text-align: center;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 40rem) {
+  .shell { width: calc(100% - 2rem); }
+  .brand { min-height: 3.55rem; }
+  main.shell { padding-block: 1.25rem 2.75rem; }
+
+  .hero {
+    min-height: 14.5rem;
+    border-radius: 1.2rem;
+  }
+
+  .region-picker { margin-top: 1.45rem; }
+  .region-option span { min-width: 3.75rem; }
+  .results { margin-top: 1.45rem; }
+}
